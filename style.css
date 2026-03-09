@@ -1,0 +1,29 @@
+/* 1. universal selector - Menghapus Margin Bawaan Browser */
+
+*{
+    margin : 0;
+    padding: 0;
+}
+
+/* 2. Element Selector - Semua span akan miring*/
+span{
+    font-style: italic;
+}
+
+/* 3. Class Selector - Gunakan Tanda titik (.) */
+.teks-biru{
+    color: dodgerblue;
+}
+
+/* 4. ID Selector - Gunakan Tanda Pagar (#) */
+#judul-utama{
+    text-align: center;
+    text-transform: uppercase;
+    color: #333;
+}
+
+/* 5. Descendant Selector - Memilih P Hanya Jika di dalam kontainer */
+.kontainer p{
+    background-color: yellow;
+    font-weight: bold;
+}
